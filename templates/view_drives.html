@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Available Placement Drives</h2>
+</div>
+
+<div class="row">
+
+{% if drives %}
+
+
+{% for drive in drives %}
+
+<div class="col-md-6 mb-4">
+
+    <div class="card shadow-sm h-100">
+
+        <div class="card-body">
+
+            <h5 class="card-title">{{ drive.company.name }}</h5>
+
+            <p class="text-muted mb-2">
+                <strong>Role:</strong> {{ drive.role }}
+            </p>
+
+            <p class="text-muted mb-3">
+                <strong>Deadline:</strong> {{ drive.deadline }}
+            </p>
+
+            <a href="/apply/{{ drive.id }}" class="btn btn-success">
+                Apply
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+
+{% else %}
+
+<div class="col-12">
+    <div class="alert alert-info">
+        No placement drives available at the moment.
+    </div>
+</div>
+
+{% endif %}
+
+</div>
+
+{% endblock %}

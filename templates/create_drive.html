@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-center">
+
+<div class="card shadow-sm p-4" style="width:500px">
+
+<h3 class="mb-4 text-center">Create Placement Drive</h3>
+
+<form method="POST">
+
+<div class="mb-3">
+<label class="form-label">Job Role</label>
+<input type="text" name="role" class="form-control" placeholder="e.g. Software Developer" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Job Description</label>
+<textarea name="description" class="form-control" rows="3" placeholder="Enter job details"></textarea>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Eligibility</label>
+<input type="text" name="eligibility" class="form-control" placeholder="e.g. CGPA > 7.0">
+</div>
+
+<div class="mb-4">
+<label class="form-label">Application Deadline</label>
+<input type="date" name="deadline" class="form-control" required>
+</div>
+
+<button type="submit" class="btn btn-primary w-100">
+Create Drive
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+{% endblock %}

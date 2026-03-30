@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Student Dashboard</h2>
+    <span class="text-muted">Welcome {{ username }}</span>
+</div>
+
+<div class="row g-4">
+
+
+<!-- View Drives -->
+<div class="col-md-6">
+    <div class="card shadow-sm h-100">
+        <div class="card-body text-center">
+            <h5 class="card-title">Available Drives</h5>
+            <p class="text-muted">Browse placement opportunities from companies.</p>
+            <a href="/drives" class="btn btn-primary">View Drives</a>
+        </div>
+    </div>
+</div>
+
+<!-- My Applications -->
+<div class="col-md-6">
+    <div class="card shadow-sm h-100">
+        <div class="card-body text-center">
+            <h5 class="card-title">My Applications</h5>
+            <p class="text-muted">Track the status of drives you applied to.</p>
+            <a href="/my_applications" class="btn btn-secondary">View Applications</a>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+<hr class="my-5">
+
+<div class="row">
+
+
+<!-- Placement Tips -->
+<div class="col-md-6">
+    <div class="card p-3 shadow-sm">
+        <h5>Placement Tips</h5>
+        <ul class="mb-0">
+            <li>Apply to drives before deadlines</li>
+            <li>Keep your resume updated</li>
+            <li>Prepare for interviews in advance</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Quick Stats -->
+<div class="col-md-6">
+    <div class="card p-3 shadow-sm">
+        <h5>Quick Stats</h5>
+        <p>Total Applications: <strong>{{ stats.applied }}</strong></p>
+        <p>Active Drives: <strong>{{ stats.drives }}</strong></p>
+    </div>
+</div>
+
+
+</div>
+
+{% endblock %}
+

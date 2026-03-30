@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-center">
+
+<div class="card shadow-sm p-4" style="width:420px">
+
+<h4 class="mb-3 text-center">Confirm Application</h4>
+
+<p class="text-center">
+You are applying for:
+</p>
+
+<ul>
+<li><strong>Company:</strong> {{ drive.company.name }}</li>
+<li><strong>Role:</strong> {{ drive.role }}</li>
+<li><strong>Deadline:</strong> {{ drive.deadline }}</li>
+</ul>
+
+<form method="POST">
+
+<button class="btn btn-success w-100">
+Confirm Application
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+{% endblock %}

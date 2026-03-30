@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Admin Dashboard</h2>
+    <span class="text-muted">System Management</span>
+</div>
+
+<div class="row g-4">
+
+
+<!-- Manage Students -->
+<div class="col-md-4">
+
+    <div class="card shadow-sm h-100">
+
+        <div class="card-body text-center">
+
+            <h5 class="card-title">Manage Students</h5>
+
+            <p class="text-muted">
+                View and manage registered students.
+            </p>
+
+            <a href="/manage_students" class="btn btn-primary">
+                View Students
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Manage Companies -->
+<div class="col-md-4">
+
+    <div class="card shadow-sm h-100">
+
+        <div class="card-body text-center">
+
+            <h5 class="card-title">Manage Companies</h5>
+
+            <p class="text-muted">
+                View and manage registered companies.
+            </p>
+
+            <a href="/manage_companies" class="btn btn-secondary">
+                View Companies
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Manage Drives -->
+<div class="col-md-4">
+
+    <div class="card shadow-sm h-100">
+
+        <div class="card-body text-center">
+
+            <h5 class="card-title">Manage Drives</h5>
+
+            <p class="text-muted">
+                View all placement drives in the system.
+            </p>
+
+            <a href="/manage_drives" class="btn btn-warning">
+                View Drives
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+<hr class="my-5">
+
+<div class="row">
+
+<div class="col-md-12">
+
+<div class="card p-4 shadow-sm">
+
+<h5>Admin Responsibilities</h5>
+
+<ul class="mb-0">
+<li>Monitor student registrations</li>
+<li>Manage company accounts</li>
+<li>Oversee placement drives</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

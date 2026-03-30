@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Company Dashboard</h2>
+    <span class="text-muted">Welcome {{ username }}</span>
+</div>
+
+<div class="row g-4">
+
+
+<!-- Create Drive -->
+<div class="col-md-6">
+
+    <div class="card shadow-sm h-100">
+
+        <div class="card-body text-center">
+
+            <h5 class="card-title">Create Placement Drive</h5>
+
+            <p class="text-muted">
+                Post a new job opportunity for students.
+            </p>
+
+            <a href="/create_drive" class="btn btn-primary">
+                Create Drive
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- My Drives -->
+<div class="col-md-6">
+
+    <div class="card shadow-sm h-100">
+
+        <div class="card-body text-center">
+
+            <h5 class="card-title">My Drives</h5>
+
+            <p class="text-muted">
+                View and manage the placement drives you created.
+            </p>
+
+            <a href="/company_drives" class="btn btn-secondary">
+                View Drives
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+<hr class="my-5">
+
+<div class="row">
+
+
+<div class="col-md-12">
+
+    <div class="card p-4 shadow-sm">
+
+        <h5>Company Actions</h5>
+
+        <ul class="mb-0">
+            <li>Create new recruitment drives</li>
+            <li>View students who applied</li>
+            <li>Manage active drives</li>
+        </ul>
+
+    </div>
+
+</div>
+
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>My Placement Drives</h2>
+    <a href="/create_drive" class="btn btn-primary">Create New Drive</a>
+</div>
+
+{% if drives %}
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+<tr>
+<th>Role</th>
+<th>Deadline</th>
+<th>Applicants</th>
+</tr>
+</thead>
+
+<tbody>
+
+{% for drive in drives %}
+
+<tr>
+
+<td>{{ drive.role }}</td>
+
+<td>{{ drive.deadline }}</td>
+
+<td>
+
+<a href="/view_applicants/{{ drive.id }}" class="btn btn-sm btn-secondary">
+View Applicants
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+{% else %}
+
+<div class="alert alert-info">
+You have not created any placement drives yet.
+</div>
+
+{% endif %}
+
+{% endblock %}
+
+
